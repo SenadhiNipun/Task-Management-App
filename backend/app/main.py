@@ -7,14 +7,30 @@ from fastapi import Query
 import re
 from fastapi.middleware.cors import CORSMiddleware
 
+<<<<<<< HEAD
 
 
 
+=======
+from fastapi.middleware.cors import CORSMiddleware
+>>>>>>> main
 
 app = FastAPI()
 
 app.add_middleware(
     CORSMiddleware,
+<<<<<<< HEAD
+=======
+    allow_origins=["http://localhost:3000"],
+    allow_methods=["*"],
+    allow_headers=["*"],
+)
+
+
+
+app.add_middleware(
+    CORSMiddleware,
+>>>>>>> main
     allow_origins=["*"],   # allow frontend access (OK for learning)
     allow_credentials=True,
     allow_methods=["*"],
